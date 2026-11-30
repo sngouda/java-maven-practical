@@ -4,7 +4,7 @@ package com.demo;
 public class App{
 
 	public static void main(String args[]){
-		system.out.println("Hello from Jenkins CI/CD");
+		System.out.println("Hello from Jenkins CI/CD");
 
 	}
 
